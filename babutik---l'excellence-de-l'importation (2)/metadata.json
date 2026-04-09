@@ -1,0 +1,9 @@
+{
+  "name": "Babutik - L'Excellence de l'Importation",
+  "description": "Plateforme premium d'import-export spécialisée entre Dubaï, la Chine et la RDC. Sourcing exclusif (Alibaba, Taobao, Pinduoduo) pour professionnels et particuliers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
